@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guide Library | GPS · Navigator Hub</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html"><b>GPS · Navigator Hub</b><small>Resources for South Carolina educators</small></a>
+  <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="teacher-navigator.html">Teacher Navigator</a><a href="admin-navigator.html">Administrator Navigator</a><a href="library.html" aria-current="page">Guide Library</a></nav>
+</div></header>
+<div class="banner"><b>Resource site</b> The home and learning center of GPS. To use a Navigator, log in through the <a href="https://portal.edanalytics.app/">EA Portal</a>.</div>
+<main id="main">
+
+<div class="library-hero"><div class="wrap">
+  <span class="eyebrow">The resource library</span><h1>Find your guide.</h1><p>Browse <span id="total-count">19</span> resources. Start with an individual dashboard guide, or choose an interactive walkthrough. Filter by Navigator, topic, or format.</p>
+</div></div>
+<section><div class="wrap">
+  <div class="resource-layout">
+    <aside class="topic-rail" aria-label="Resource topics">
+      <details class="topic-picker" open><summary>Browse by topic</summary><div class="topic-list">
+      <!-- Topic order and names live here; counts fill in automatically. A card's data-topic must match a name below (use | to list more than one). -->
+      <button type="button" class="topic-button" data-topic="" aria-pressed="true"><span>All topics</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Getting started" aria-pressed="false"><span>Getting Started</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Assessments" aria-pressed="false"><span>Assessments</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Predictions and targets" aria-pressed="false"><span>Predictions and Targets</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Enrollment" aria-pressed="false"><span>Enrollment</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Course grades" aria-pressed="false"><span>Course Grades</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Growth" aria-pressed="false"><span>Growth</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Verification" aria-pressed="false"><span>Verification</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Accountability" aria-pressed="false"><span>Accountability</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="College and career readiness" aria-pressed="false"><span>College and Career Readiness</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="Profiles" aria-pressed="false"><span>Profiles</span><span class="count"></span></button>
+      <button type="button" class="topic-button" data-topic="MTSS and interventions" aria-pressed="false"><span>MTSS and Interventions</span><span class="count"></span></button>
+    </div></details>
+    </aside>
+    <div id="lib" data-count="{shown} of {total} resources">
+      <label class="search-label" for="q">Search resources</label>
+      <input type="search" id="q" placeholder="Search resources">
+      <div class="resource-filters">
+        <label class="select-filter">Navigator<select id="f-nav"><option value="">All Navigators</option><option value="Administrator Navigator">Administrator Navigator</option><option value="Teacher Navigator">Teacher Navigator</option></select></label>
+        <label class="select-filter">Format<select id="f-format"><option value="">All formats</option><option value="One-pager">One-pager</option><option value="Guide">Guide</option></select></label>
+        <button type="button" class="btn btn-ghost" id="f-reset">Reset filters</button>
+      </div>
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <div class="grid g2" id="list">
+      <!-- ADD A GUIDE: put the file in the matching topic folder under guides/, then copy a card below. -->
+      <article class="card resource-card" data-topic="Getting started" data-nav="Administrator Navigator|Teacher Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/getting-started/guide-intro-to-administrator-and-teacher-navigator.html">Introduction to Administrator and Teacher Navigator</a></h3>
+        <p>Starting guide to understanding how to navigate and understand the data within the GPS Navigators</p>
+      </article>
+      <article class="card resource-card" data-topic="Getting started" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/getting-started/guide-administrator-navigator-ois.html">Administrator Navigator Guide, made for OIS</a></h3>
+        <p>Guide created for Admin Nav, focusing on Early Childhood Education use cases. Applicable for all users.</p>
+      </article>
+      <article class="card resource-card" data-topic="Getting started|MTSS and interventions" data-nav="Teacher Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/getting-started/guide-mtss-select-students-and-staff.html">How do I select students and staff for interventions in Teacher Nav? (MTSS)</a></h3>
+        <p>Step-by-step guide to choosing students and staff for MTSS interventions in Teacher Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Getting started" data-nav="Teacher Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/getting-started/one-pager-teacher-navigator-overview.html">Teacher Nav Overview</a></h3>
+        <p>Getting-started reference for Teacher Navigator's student, group, and intervention views.</p>
+      </article>
+      <article class="card resource-card" data-topic="Assessments" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/assessments/one-pager-assessment-dashboard.html">Assessment Dashboard</a></h3>
+        <p>Guide for using the Assessment Dashboard in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Assessments" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/assessments/one-pager-assessment-student-detail.html">Assessments: Student Detail</a></h3>
+        <p>Guide for navigating the Assessments: Student Detail dashboard on Administrator Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Predictions and targets" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/predictions-and-targets/one-pager-predictions-and-targets.html">Predictions and Targets</a></h3>
+        <p>Guide for viewing predictions and performance targets in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Enrollment" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/enrollment/one-pager-adm.html">Average Daily Membership (ADM)</a></h3>
+        <p>Guide for using the ADM in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Enrollment" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/enrollment/guide-adm-guided-tour.html">Average Daily Membership (ADM): A Guided Tour</a></h3>
+        <p>An interactive walkthrough of the Average Daily Membership (ADM) Dashboard inside Administrator Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Course grades" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/course-grades/one-pager-course-grades.html">Course Grades</a></h3>
+        <p>Guide for using the Course Grades dashboard and Course Grade: Student Detail dashboard in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Growth" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/growth/one-pager-growth-dashboard.html">Growth Dashboard</a></h3>
+        <p>Guide for using the Growth Dashboard in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Growth" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/growth/one-pager-growth-student-progress.html">Growth Student Progress</a></h3>
+        <p>Guide for monitoring individual student growth and progress metrics in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Verification" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/verification/one-pager-high-school-cohort-verification.html">High School Cohort Verification</a></h3>
+        <p>Guide for reviewing and verifying student cohort assignments in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Verification" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/verification/one-pager-growth-roster-verification.html">Growth Roster Verification</a></h3>
+        <p>Guide for verifying student roster data within the Growth Dashboard in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Accountability" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/accountability/one-pager-metrics-dashboard.html">Metrics Dashboard</a></h3>
+        <p>Guide for using the Metrics Dashboard to analyze key performance indicators in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Accountability" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/accountability/one-pager-metric-comparison-dashboard.html">Metric Comparison Dashboard</a></h3>
+        <p>Guide for comparing performance metrics across schools, groups, and reporting periods in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="College and career readiness" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/college-and-career-readiness/one-pager-on-track-and-ccr.html">On Track and College and Career Readiness</a></h3>
+        <p>Guide for using the On Track and College and Career Readiness dashboard in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="Profiles" data-nav="Administrator Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/profiles/one-pager-sections-profile.html">Sections Dashboard</a></h3>
+        <p>Guide for using the Sections Dashboard to review course and section-level performance data in Admin Navigator</p>
+      </article>
+      <article class="card resource-card" data-topic="MTSS and interventions" data-nav="Teacher Navigator" data-format="One-pager">
+        <h3><a class="stretch" href="viewer.html?f=guides/mtss-and-interventions/one-pager-groups-and-interventions.html">Teacher Nav - Groups and Interventions</a></h3>
+        <p>Guide for creating, editing, and applying groups and interventions in Teacher Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Assessments" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/assessments/guide-assessment-dashboard.html">Assessment Dashboard</a></h3>
+        <p>An interactive walkthrough of the Assessment Dashboard inside Administrator Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Assessments" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/assessments/guide-assessment-student-detail.html">Assessment Student Detail</a></h3>
+        <p>An interactive walkthrough of the Assessment Student Detail dashboard inside Administrator Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Growth" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/growth/guide-growth-dashboard.html">Growth Dashboard</a></h3>
+        <p>An interactive walkthrough of the Growth Dashboard inside Administrator Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Verification" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/verification/guide-growth-roster-verification.html"> Growth Roster Verification Dashboard</a></h3>
+        <p>An interactive walkthrough of the Growth Roster Verification Dashboard inside Administrator Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Growth" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/verification/guide-growth-roster-verification.html">Growth Roster Verification Dashboard</a></h3>
+        <p>An interactive walkthrough of the Growth Roster Verification Dashboard inside Administrator Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Growth" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/growth/guide-growth-student-progress.html">Growth: Student Progress</a></h3>
+        <p>An interactive walkthrough of the Growth: Student Progress Dashboard inside Administrator Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="Verification" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/verification/guide-high-school-cohort-verification.html">High School Cohort Verification</a></h3>
+        <p>An interactive walkthrough of the High School Cohort Verification Dashboard inside Administrator Navigator.</p>
+      </article>
+       <article class="card resource-card" data-topic="Accountability" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/accountability/guide-metric-comparison.html">Metric Comparison</a></h3>
+        <p>An interactive walkthrough of the Metric Comparison Dashboard inside Administrator Navigator.</p>
+      </article>
+       <article class="card resource-card" data-topic="Accountability" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/verification/guide-metrics-dashboard.html">Metrics Dashboard</a></h3>
+        <p>An interactive walkthrough of the Metrics Dashboard inside Administrator Navigator.</p>
+      </article>
+      <article class="card resource-card" data-topic="College and career readiness" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/college-and-career-readiness/guide-on-track-and-ccr.html">On Track and College and Career Readiness Dashboard</a></h3>
+        <p>An interactive walkthrough of the On Track and College and Career Readiness Dashboard inside Administrator Navigator.</p>
+      </article>
+       <article class="card resource-card" data-topic="Predictions and targets" data-nav="Administrator Navigator" data-format="Guide">
+        <h3><a class="stretch" href="viewer.html?f=guides/predictions-and-targets/guide-predictions-and-targets.html">Predictions and Targets</a></h3>
+        <p>An interactive walkthrough of the Predictions and Targets Dashboard inside Administrator Navigator.</p>
+      </article>
+      </div>
+      <p class="empty" id="empty">No resources match these filters. Try a different search, or reset the filters.</p>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div><b>Growing Pathways for Students</b><br>South Carolina Department of Education<br>Questions or suggestions? Email <a href="mailto:gps@ed.sc.gov">gps@ed.sc.gov</a>.</div>
+  <div>Need access? Contact your district user administrator, or use the <a href="index.html#access">access request form</a>.</div>
+</div></footer>
+
+<script src="site.js"></script>
+</body>
+</html>
